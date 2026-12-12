@@ -1,0 +1,58 @@
+# v0 sandbox internal files
+__v0_runtime_loader.js
+__v0_devtools.tsx
+__v0_jsx-dev-runtime.ts
+.snowflake/
+.v0-trash/
+.vercel/
+
+# Environment variables
+.env*
+!.env.example
+.env*.local
+
+# Common ignores
+node_modules
+.next/
+.DS_Store
+.vercel
+# secrets and runtime data: never commit
+.env
+.env.*
+!.env.example
+*.session
+*.session-journal
+.secrets/
+sessions/
+tdata/
+*.key
+*.pem
+*.keystore
+*.jks
+google-services.json
+*firebase-key*.json
+data-mainnet/
+instances/
+# databases, logs, archives
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.log
+*.log.*
+*.zip
+*.apk
+*.aab
+*.pid
+# build and environments
+__pycache__/
+*.pyc
+venv/
+.venv/
+node_modules/
+target/
+build/
+dist/
+.next/
+.mypy_cache/
+.pytest_cache/
