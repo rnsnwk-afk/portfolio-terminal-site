@@ -1,4 +1,15 @@
-# Cunemu Site
+<div align="center">
+
+# Portfolio Terminal
+
+**Сайт-портфолио в стиле интерактивного терминала (Next.js)**
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+</div>
+
+## О проекте
 
 Личный сайт-портфолио `apfs.exe` (`@cunemu`), оформленный как интерактивный терминал.
 
