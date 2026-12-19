@@ -23,7 +23,7 @@
 
 **Сайт:** [cunemu.vercel.app](https://cunemu.vercel.app/) · **GitHub:** [github.com/cunemu](https://github.com/cunemu/)
 
-## Возможности
+## <a><img src="docs/readme/star.svg" width="35" alt="" align="absmiddle"></a>Возможности
 
 - Профиль и ссылки на Telegram, GitHub, TikTok и Discord.
 - Раздел магазина с готовыми сообщениями для связи в Telegram.
@@ -32,7 +32,7 @@
 - AI-чат через Gemini API.
 - Адаптация интерфейса для мобильных устройств и компьютеров.
 
-## Технологии
+## <a><img src="docs/readme/plug.svg" width="35" alt="" align="absmiddle"></a>Технологии
 
 - Next.js 16 и React 19
 - TypeScript
@@ -41,7 +41,7 @@
 
 <a id="start"></a>
 
-## Локальный запуск
+## <a><img src="docs/readme/terminal.svg" width="35" alt="" align="absmiddle"></a>Локальный запуск
 
 Нужны Node.js 20.9 или новее и pnpm 10.
 
@@ -66,7 +66,7 @@ GEMINI_API_KEY=ваш_ключ_gemini
 pnpm exec next build --webpack
 ```
 
-## Настройка
+## <a><img src="docs/readme/gear.svg" width="35" alt="" align="absmiddle"></a>Настройка
 
 - Профиль, контакты, ссылки и тексты магазина находятся в `lib/site-config.ts`.
 - Аватар и фон находятся в `public/avatar.jpg` и `public/background.jpg`.
@@ -75,7 +75,7 @@ pnpm exec next build --webpack
 
 Для деплоя на Vercel задайте `GEMINI_API_KEY` в переменных окружения проекта. `vercel.json` содержит команду установки и сборки.
 
-## Структура
+## <a><img src="docs/readme/folder.svg" width="35" alt="" align="absmiddle"></a>Структура
 
 | Путь | Назначение |
 | --- | --- |
@@ -84,7 +84,7 @@ pnpm exec next build --webpack
 | `lib/site-config.ts` | Данные профиля и социальные ссылки |
 | `public/` | Аватар, фон и иконки |
 
-## Лицензия
+## <a><img src="docs/readme/scroll.svg" width="35" alt="" align="absmiddle"></a>Лицензия
 
 `LICENSE` разрешает просматривать и изучать проект для личной некоммерческой справки и использовать общие идеи для самостоятельной реализации. Лицензия не разрешает копировать или изменять код, включать его в другие проекты, распространять или использовать коммерчески без письменного согласия автора. Это пользовательская ограничительная лицензия, а не стандартная open-source лицензия.
 
