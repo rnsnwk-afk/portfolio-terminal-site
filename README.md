@@ -12,7 +12,10 @@
 
 <p align="center"><strong>Сайт-портфолио в стиле интерактивного терминала (Next.js)</strong></p>
 
-<p align="center"><sub>Next.js · <a href="LICENSE">View and Reference License</a></sub></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white" alt="Next.js">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-view_only-lightgrey" alt="View and Reference License"></a>
+</p>
 
 ## <a><img src="docs/readme/terminal.svg" width="35" alt="" align="absmiddle"></a>О проекте
 
