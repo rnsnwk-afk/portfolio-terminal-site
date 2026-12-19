@@ -1,15 +1,20 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 576px)" srcset="docs/readme/compact.svg">
+    <img src="docs/readme/cover.svg" width="100%" alt="Portfolio Terminal — Интерактивное портфолио">
+  </picture>
+</p>
 
-# Portfolio Terminal
+<p align="center">
+  <a href="#start"><img src="docs/readme/start-mint.svg" alt="Запуск" width="112"></a> &nbsp;
+  <a href="https://github.com/rnsnwk-afk/portfolio-terminal-site/archive/refs/heads/main.zip"><img src="docs/readme/zip.svg" alt="Скачать ZIP" width="147"></a>
+</p>
 
-**Сайт-портфолио в стиле интерактивного терминала (Next.js)**
+<p align="center"><strong>Сайт-портфолио в стиле интерактивного терминала (Next.js)</strong></p>
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![License: MIT](https://img.shields.io/badge/license-MIT-green)
+<p align="center"><sub>Next.js · <a href="LICENSE">View and Reference License</a></sub></p>
 
-</div>
-
-## О проекте
+## <a><img src="docs/readme/terminal.svg" width="35" alt="" align="absmiddle"></a>О проекте
 
 Личный сайт-портфолио `apfs.exe` (`@cunemu`), оформленный как интерактивный терминал.
 
@@ -30,6 +35,8 @@
 - TypeScript
 - Tailwind CSS 4
 - Vercel Analytics
+
+<a id="start"></a>
 
 ## Локальный запуск
 
@@ -82,4 +89,8 @@ pnpm exec next build --webpack
 
 ---
 
-<p align="center">Автор: <b>severom</b> · нужен похожий бот? Пишите в Telegram <a href="https://t.me/cunemu"><b>@cunemu</b></a></p>
+<p align="center">
+  <a href="https://t.me/cunemu"><img src="docs/readme/dm-mint.svg" alt="Написать в Telegram" width="222"></a>
+</p>
+
+[Портфолио severom](https://github.com/rnsnwk-afk) · [Лицензия](LICENSE)
